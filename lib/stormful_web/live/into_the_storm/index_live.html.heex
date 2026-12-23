@@ -1,0 +1,53 @@
+<div class="flex flex-col gap-4">
+  <!-- Header -->
+  <div class="text-center">
+    <h1 class="text-4xl font-bold mb-4">
+      <.cool_header little_name="ideas ideas ideas and stuff, blah blah, welcome to the..." big_name="Sensicality Center" />
+    </h1>
+    <p class="text-lg text-white/70 max-w-md mx-auto">
+      welcome, or welcome back, wanna give a new thought a go? i mean i would if i were you. just joking who cares this is just a dumb machine talkin.
+    </p>
+  </div>
+  
+<!-- Main CTA Button -->
+  <div class="flex justify-center">
+    <.link navigate={~p"/sensicality/begin"}>
+      <.button class="text-xl flex items-center gap-2 text-yellow-300">
+        <div class="p-2">
+          {@button_text}
+          <.icon name="hero-bolt" ></.icon>
+        </div>
+      </.button>
+    </.link>
+  </div>
+  
+  <div>
+    <h2 class="text-2xl font-bold mb-4">
+      <.cool_header little_name="starred ones" big_name="the ones that may be needed" />
+    </h2>
+
+    <div class="flex gap-2">
+      <.sensical_card
+        :for={starred_sensicality <- @starred_sensicalities}
+        title={starred_sensicality.sensical.title}
+        href={~p"/sensicality/#{starred_sensicality.sensical.id}"}
+        variant="starred"
+      />
+    </div>
+  </div>
+  
+  <div>
+    <h2 class="text-2xl font-bold mb-4">
+      <.cool_header little_name="all the dudes" big_name="old & probably nonimportant sensicals" />
+    </h2>
+
+    <div class="flex gap-2">
+      <.sensical_card
+        :for={sensicality <- @sensicalities}
+        title={sensicality.title}
+        href={~p"/sensicality/#{sensicality}"}
+        variant="regular"
+      />
+    </div>
+  </div>
+</div>

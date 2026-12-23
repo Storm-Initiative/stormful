@@ -246,22 +246,12 @@ defmodule StormfulWeb.CoreComponents do
     <button
       type={@type}
       class={[
-        "bg-blue-700 hover:bg-blue-600 text-white",
-        "group relative overflow-hidden rounded-lg py-2 px-3",
-        "bg-black/20 hover:bg-black/40",
-        "border border-white/10 hover:border-white/20",
-        "transition-all duration-300 ease-out",
-        "hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(56,189,248,0.2)]",
-        "font-semibold leading-6",
+        "bg-blue-700 hover:bg-blue-600 text-white rounded-md p-2 flex items-center",
         @class
       ]}
       {@rest}
     >
       {render_slot(@inner_block)}
-      <span class="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-transparent
-        translate-x-[-100%] group-hover:translate-x-[100%]
-        transition-transform duration-500">
-      </span>
     </button>
     """
   end
