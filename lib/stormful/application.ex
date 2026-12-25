@@ -14,12 +14,12 @@ defmodule Stormful.Application do
       {Phoenix.PubSub, name: Stormful.PubSub},
       # Start the Finch HTTP client for sending emails
       {Finch, name: Stormful.Finch},
-      # Start the Queue Processor for background jobs
-      {Stormful.Queue.Processor, []},
-      # Start a worker by calling: Stormful.Worker.start_link(arg)
-      # {Stormful.Worker, arg},
       # Start to serve requests, typically the last entry
-      StormfulWeb.Endpoint
+      StormfulWeb.Endpoint,
+      %{
+        id: Lightninq.Eend,
+        start: {Lightninq.Eend, :start_link, [0]}
+      }
     ]
 
     # See https://hexdocs.pm/elixir/Supervisor.html
