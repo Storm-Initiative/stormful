@@ -1,4 +1,9 @@
-defmodule Lightninq.Eend do
+defmodule LightninQ.EEnd do
+  @moduledoc """
+  LightninQ is our in-house Queue system, that is kinda work in progress, so yea u can move along or contribute
+
+  also, Eend means ExposedEnd
+  """
   use Agent
 
   def start_link(initial_value) do

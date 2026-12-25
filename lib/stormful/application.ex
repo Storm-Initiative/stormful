@@ -17,8 +17,8 @@ defmodule Stormful.Application do
       # Start to serve requests, typically the last entry
       StormfulWeb.Endpoint,
       %{
-        id: Lightninq.Eend,
-        start: {Lightninq.Eend, :start_link, [0]}
+        id: LightninQ.EEnd,
+        start: {LightninQ.EEnd, :start_link, [0]}
       }
     ]
 
