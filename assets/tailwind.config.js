@@ -9,7 +9,8 @@ module.exports = {
   content: [
     "./js/**/*.js",
     "../lib/stormful_web.ex",
-    "../lib/stormful_web/**/*.*ex"
+    "../lib/stormful_web/**/*.*ex",
+    "../lib/stormful/**/*.*ex"
   ],
   theme: {
     extend: {

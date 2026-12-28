@@ -1,12 +1,8 @@
 <.flash_group flash={@flash} />
 
 <div class="flex flex-col gap-12 mt-4 mx-6 sm:mx-24">
-  <div class="text-4xl underline font-bold flex flex-col items-center gap-4">
-    <h1>Stormful</h1>
-    <.animated_lightning_svg />
-  </div>
   <div class="flex justify-center">
-    <ul class="flex items-center gap-4 text-xl leading-6 font-semibold">
+    <ul class="flex items-center gap-4 text-xl leading-6 font-semibold text-orange-400">
       <li>
         <.link href={~p"/users/register"}>
           Register
@@ -21,25 +17,145 @@
   </div>
 
   <div class="flex flex-col gap-4">
-    <h2 class="text-2xl font-semibold">Welcome, welcome to Stormful!</h2>
-
-    <div class="flex flex-col gap-2 text-lg">
-      <p>
-        This is the place where you can unleash your ideas at the speed of your thoughts. You think and you write and that's it.
-      </p>
-      <p>
-        No 1231243234214 interfaces, no lots of buttons; simple, basic and very very powerful.
-      </p>
-      <p>
-        Link to repo:
-        <a
-          class="text-yellow-400 font-semibold"
-          target="_blank"
-          href="https://github.com/Storm-Initiative/stormful"
-        >
-          GitHub: Storm-Initiative/stormful
-        </a>
-      </p>
+    <div class="flex flex-col items-center gap-2 mb-8">
+      <h2 class="text-2xl font-semibold">Halt. You've reached</h2>
+      <h2 class="text-5xl font-semibold">
+        <.link href={~p"/"} class="underline">
+          Stormful
+        </.link>
+      </h2>
     </div>
+
+
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div class="flex flex-col gap-2 text-lg border-[1px] border-white p-6">
+        <div class="flex gap-2 items-center text-xl">
+          <.icon name="hero-book-open" class="size-8" />
+          <p>
+            Open Source
+          </p>
+        </div>
+        <p>
+          Stormful is open source under the license of 
+          <a 
+            class="text-orange-400 font-semibold"
+            target="_blank"
+            href="https://github.com/Storm-Initiative/stormful/blob/main/LICENSE">
+            GNU Affero General Public License v3.0
+          </a>
+          .
+          <p>
+            Project is actively in development. I, the only maintainer of the project, am encouraging anyone who wants to use this seriously to host it themselves.
+          </p>
+          <p>
+            However, I will do my absolute best to make this instance be as good as one can expect.
+          </p>
+        </p>
+        <p>
+          Link to repo:
+          <a
+            class="text-orange-400 font-semibold underline"
+            target="_blank"
+            href="https://github.com/Storm-Initiative/stormful"
+          >
+            GitHub: Storm-Initiative/stormful
+          </a>
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2 text-lg border-[1px] border-white p-6">
+        <div class="flex gap-2 items-center text-xl">
+          <.icon name="hero-wrench-screwdriver" class="size-8" />
+          <p>
+            Easy to tinker with
+          </p>
+        </div>
+
+        <p>
+          I am dev, a solo dev, I know the struggle sometimes when one opens some repo and gets shocked by complexity.
+        </p>
+
+        <p>
+          For that I will try my best to keep it as easy to tinker for anyone as possible.
+        </p>
+
+        <p>
+          For now there be no Docker image or any hosting docs, they will be coming and will be linked here somewhere.
+        </p>
+      </div>
+
+
+      <div class="flex flex-col gap-2 text-lg border-[1px] border-white p-6">
+        <div class="flex gap-2 items-center text-xl">
+          <.icon name="hero-bolt" class="size-8" />
+          <p>
+            No AI, code is handwritten.
+          </p>
+        </div>
+
+        <p>
+          Please note that at some point I have used AI on the project, and I am actively nuking all that code and replace them with handwritten qualityful/maintainable code.
+        </p>
+
+        <p>
+          It make take a bit of a time to get rid of them all, and some may even stay, but the intention is that it will be fully handwritten.
+        </p>
+      </div>
+
+
+      <div class="flex flex-col gap-2 text-lg border-[1px] border-white p-6">
+        <div class="flex gap-2 items-center text-xl">
+          <.icon name="hero-light-bulb" class="size-8" />
+          <p>
+            Easy on the eyes, and on the mind
+          </p>
+        </div>
+
+        <p>
+          UI is designed to be not in the way and very very easy in the eyes. Just you and your thoughts and nothing else.
+        </p>
+
+        <p>
+          System's general composition is tailored to not get in the way of you even while network is unstable, so u can do the beautiful "write enter, write enter, write enter" flow without any obstacle.
+        </p>
+
+        <p>
+          We got some themes, and more themes will be added over time, and the more customizations will be added per-theme. You don't like the default theme of violet background? well, ditch the Storm theme and use Despair for that beautiful darkish green.  
+        </p>
+      </div>
+    </div>
+
   </div>
+
+  <div class="flex flex-col sm:flex-row justify-center items-center gap-2 text-lg">
+    Development/maintainence is in the hands of
+    <a class="flex gap-1 items-center text-orange-400 font-semibold text-xl" href="https://github.com/Storm-Initiative" target="_blank">
+      <span>
+        Storm
+      </span>
+      <span class="flex items-center ml-[-36px]">
+        <canvas id="initiative-i" width="100" height="100"></canvas>
+      nitiative
+      </span>
+    </a>
+  </div>
+
+
 </div>
+
+<script>
+  const canvas = document.getElementById("initiative-i");
+  const theContext = canvas.getContext("2d")
+
+  theContext.lineWidth = 2;
+
+  theContext.moveTo(100,0)
+  theContext.lineTo(50,30)
+  theContext.lineTo(100,15)
+  theContext.lineTo(50,45)
+  theContext.lineTo(100,30)
+  theContext.lineTo(0,100)
+  theContext.strokeStyle="rgb(251 146 60)"
+  theContext.stroke()
+</script>

@@ -10,9 +10,13 @@
     <link phx-track-static rel="stylesheet" href={~p"/assets/app.css"} />
     <script defer phx-track-static type="text/javascript" src={~p"/assets/app.js"}>
     </script>
+    <meta name="description" 
+    content="Welcome to Stormful: Take notes without clutter. Free, open source, fast, reactive, easy on the eyes. Into the Storm!" />
+    <meta name="keywords" content="notes, notetaking, open source, free, writing, stormful, into the storm">
+    <meta name="robots" content="index, nofollow">
   </head>
   <%= unless assigns[:profile] do %>
-    <body class="bg-indigo-900 text-white min-h-screen antialiased">
+    <body class="bg-violet-950 text-white min-h-screen antialiased">
       <div>
         {@inner_content}
       </div>
