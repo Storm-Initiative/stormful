@@ -203,7 +203,7 @@ defmodule StormfulWeb.UserAuth do
     if profile.style == "despair" do
       conn |> assign(:main_bg_color, "bg-green-900") |> assign(:main_text_color, "text-white")
     else
-      conn |> assign(:main_bg_color, "bg-indigo-900") |> assign(:main_text_color, "text-white")
+      conn |> assign(:main_bg_color, "bg-violet-950") |> assign(:main_text_color, "text-white")
     end
   end
 
