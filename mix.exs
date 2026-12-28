@@ -4,14 +4,14 @@ defmodule Stormful.MixProject do
   def project do
     [
       app: :stormful,
-      version: "0.1.0",
-      elixir: "~> 1.18",
+      version: "0.0.3",
+      elixir: "~> 1.20",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
       deps: deps(),
       listeners: [Phoenix.CodeReloader],
-       compilers: [:phoenix_live_view] ++ Mix.compilers(),
+      compilers: [:phoenix_live_view] ++ Mix.compilers()
     ]
   end
 
@@ -37,7 +37,7 @@ defmodule Stormful.MixProject do
       {:bcrypt_elixir, "~> 3.0"},
       {:phoenix, "~> 1.8.3"},
       {:phoenix_ecto, "~> 4.4"},
-      {:ecto_sql, "~> 3.10"},
+      {:ecto_sql, "~> 3.15"},
       {:postgrex, ">= 0.0.0"},
       {:phoenix_html, "~> 4.0"},
       {:phoenix_live_reload, "~> 1.2", only: :dev},
@@ -64,7 +64,7 @@ defmodule Stormful.MixProject do
       {:dns_cluster, "~> 0.1.1"},
       {:bandit, "~> 1.2"},
       {:gen_smtp, "~> 1.0"},
-      {:req, "~> 0.5.7"},
+      {:req, "~> 0.7.5"},
       {:ecto_ulid, "~> 0.3.0"},
       {:timex, "~> 3.7"}
     ]
