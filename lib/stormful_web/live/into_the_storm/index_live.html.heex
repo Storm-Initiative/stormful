@@ -26,7 +26,7 @@
       <.cool_header little_name="starred ones" big_name="the ones that may be needed" />
     </h2>
 
-    <div class="flex gap-2">
+    <div class="flex gap-2 flex-wrap">
       <.sensical_card
         :for={starred_sensicality <- @starred_sensicalities}
         title={starred_sensicality.sensical.title}
@@ -41,7 +41,7 @@
       <.cool_header little_name="all the dudes" big_name="old & probably nonimportant sensicals" />
     </h2>
 
-    <div class="flex gap-2">
+    <div class="flex gap-2 flex-wrap">
       <.sensical_card
         :for={sensicality <- @sensicalities}
         title={sensicality.title}

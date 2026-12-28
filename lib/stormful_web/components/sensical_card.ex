@@ -31,7 +31,7 @@ defmodule StormfulWeb.SensicalCard do
     <.link
       navigate={@href}
     >
-      <div class="bg-orange-600 text-black p-2 rounded-md relative hover:bg-orange-900 hover:text-white">
+      <div class="bg-orange-600 text-black p-2 rounded-md relative hover:bg-orange-900 hover:text-white text-nowrap">
         <div class="absolute left-0 top-0 w-full h-full from-orange-400/10 bg-gradient-to-r bg-orange/40"></div>
         <h3>
           {@title}
